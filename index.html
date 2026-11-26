@@ -65,13 +65,13 @@
  </form>
 </div></div>
 <script>
-const statuses=['Pending','Complete','Loaded','Unloading','Missed'];
+const statuses=['Pending','Complete','Loaded'];
 const starter=[
  {order:'ORD-1001',cpt:'CPT-DEL',destination:'Delhi',truck:'TRK-204',date:'2026-11-18',status:'Pending'},
  {order:'ORD-1002',cpt:'CPT-JAI',destination:'Jaipur',truck:'TRK-118',date:'2026-11-18',status:'Loaded'},
- {order:'ORD-1003',cpt:'CPT-PNP',destination:'Panipat',truck:'TRK-309',date:'2026-11-17',status:'Unloading'},
+ {order:'ORD-1003',cpt:'CPT-PNP',destination:'Panipat',truck:'TRK-309',date:'2026-11-17',status:'Loaded'},
  {order:'ORD-1004',cpt:'CPT-GGN',destination:'Gurugram',truck:'TRK-412',date:'2026-11-17',status:'Complete'},
- {order:'ORD-1005',cpt:'CPT-LKO',destination:'Lucknow',truck:'TRK-515',date:'2026-11-16',status:'Missed'}
+ {order:'ORD-1005',cpt:'CPT-LKO',destination:'Lucknow',truck:'TRK-515',date:'2026-11-16',status:'Loaded'}
 ];
 let shipments=JSON.parse(localStorage.getItem('cptShipments')||'null')||starter;
 let view='All',editing=null;
